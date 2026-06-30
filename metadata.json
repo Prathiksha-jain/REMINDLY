@@ -1,0 +1,6 @@
+{
+  "name": "Remindly",
+  "description": "Remindly — reminders handled smartly. A smart task and reminder management app that helps users stay on top of important work, deadlines, and follow-ups through intelligent scheduling.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,73 @@
+{
+  "collections": {
+    "users": {
+      "uid": "string",
+      "name": "string",
+      "email": "string",
+      "phone": "string",
+      "pushEnabled": "boolean",
+      "emailEnabled": "boolean",
+      "callEscalationEnabled": "boolean",
+      "timezone": "string",
+      "createdAt": "timestamp"
+    },
+    "missions": {
+      "missionId": "string",
+      "userId": "string",
+      "taskName": "string",
+      "transcript": "string",
+      "deadline": "string",
+      "intent": "string",
+      "priority": "string",
+      "riskScore": "number",
+      "status": "string",
+      "blockers": "array",
+      "rescuePlan": "array",
+      "createdAt": "timestamp"
+    },
+    "reminders": {
+      "reminderId": "string",
+      "missionId": "string",
+      "userId": "string",
+      "scheduledAt": "timestamp",
+      "channel": "string",
+      "message": "string",
+      "status": "string"
+    },
+    "events": {
+      "eventId": "string",
+      "missionId": "string",
+      "userId": "string",
+      "type": "string",
+      "description": "string",
+      "createdAt": "timestamp"
+    },
+    "insights": {
+      "userId": "string",
+      "completionRate": "number",
+      "commonBlocker": "string",
+      "bestWorkingWindow": "string",
+      "recommendation": "string"
+    },
+    "agentRecommendations": {
+      "recommendationId": "string",
+      "userId": "string",
+      "taskId": "string",
+      "source": "string",
+      "agentState": "string",
+      "confidence": "number",
+      "summary": "string",
+      "reasoning": "array",
+      "recommendedAction": "string",
+      "nextBestStep": "string",
+      "reminderPlanAdvice": "object",
+      "shouldEscalate": "boolean",
+      "shouldCall": "boolean",
+      "shouldEmail": "boolean",
+      "shouldPause": "boolean",
+      "autoApplied": "boolean",
+      "applied": "boolean",
+      "createdAt": "timestamp"
+    }
+  }
+}
